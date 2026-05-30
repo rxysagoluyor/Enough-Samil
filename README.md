@@ -20,8 +20,7 @@ pkg update && pkg upgrade -y
 pkg install git python -y
 
 # Repoyu bilgisayarınıza/telefonunuza çekin
-git clone [https://github.com/rxysagoluyor/Enough-Samil.git](https://github.com/rxysagoluyor/Enough-Samil.git)
-
+git clone [https://github.com/rxysagoluyor/Enough-Samil.git]
 # Proje dizinine giriş yapın
 cd Enough-Samil
 
